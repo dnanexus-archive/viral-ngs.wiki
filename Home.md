@@ -1,6 +1,8 @@
 # EBOV NGS Pipeline on DNAnexus
-** WORKING DRAFT: may be out-of-date or wrong. **
-** Contact: Mike Lin (mlin@dnanexus.com) **
+
+**Contact: Mike Lin (mlin@dnanexus.com)**
+
+**WORKING DRAFT: may be out-of-date or wrong.**
 
 [DNAnexus](https://www.dnanexus.com) and the [Sabeti lab](http://www.sabetilab.org/) have collaborated to provide a cloud-based version of the [Broad Institute Viral Genomics](https://github.com/broadinstitute/viral-ngs) pipeline for assembly of EBOV genomes from metagenomic RNA-seq data. The pipeline uses paired-end reads from Illumina NGS instruments (MiSeq or HiSeq), formatted either as a pair of FASTQ files or as an "unmapped BAM" file.
 
