@@ -1,6 +1,6 @@
 # EBOV NGS Pipeline on DNAnexus
-#### WORKING DRAFT: may be out-of-date or wrong.
-#### Contact: Mike Lin (mlin@dnanexus.com)
+** WORKING DRAFT: may be out-of-date or wrong. **
+** Contact: Mike Lin (mlin@dnanexus.com) **
 
 [DNAnexus](https://www.dnanexus.com) and the [Sabeti lab](http://www.sabetilab.org/) have collaborated to provide a cloud-based version of the [Broad Institute Viral Genomics](https://github.com/broadinstitute/viral-ngs) pipeline for assembly of EBOV genomes from metagenomic RNA-seq data. The pipeline uses paired-end reads from Illumina NGS instruments (MiSeq or HiSeq), formatted either as a pair of FASTQ files or as an "unmapped BAM" file.
 
@@ -160,4 +160,6 @@ $ dx run "viral-ngs-assembly (Copy: Feb 8th 2015 5:26pm)" \
     -i gatk_tarball=GenomeAnalysisTK-3.3-0.tar.bz2
 ```
 
-Of course, substitute the exact name of your copy of the workflow and input filenames. The command-line interface can be scripted to run large numbers of samples, or to automate data upload and analysis from your LIMS.
+Of course, substitute the exact name of your copy of the workflow and input filenames. (You could change the workflow object's name to make it easier to enter here.)
+
+The command-line interface can be scripted to run large numbers of samples, or to automate data upload and analysis from your LIMS.
