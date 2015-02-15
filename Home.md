@@ -153,13 +153,13 @@ You can also run the human read depletion stage independently of the remainder o
 
 ### Command-line scripting
 
-You can run the workflow or automate any other operation using the [DNAnexus command-line interface](https://wiki.dnanexus.com/Command-Line-Client/Quickstart). When you have it installed and logged in to your project, run:
+You can upload data, run the workflow, or automate any other operation using the [DNAnexus command-line interface](https://wiki.dnanexus.com/Command-Line-Client/Quickstart). When you have it installed and logged in to your project, you can upload data from your workstation using e.g. `dx upload reads1.fastq.gz`, and launch the workflow on data you've uploaded:
 
 ```
-$ dx run "viral-ngs-assembly (Copy: Feb 8th 2015 5:26pm)" \
-    -i file=reads1.fastq.gz -i paired_fastq=reads2.fastq.gz \
-    -i novocraft_tarball=novocraftV3.02.08.Linux3.0.tar.gz \
-    -i gatk_tarball=GenomeAnalysisTK-3.3-0.tar.bz2
+dx run "viral-ngs-assembly (Copy: Feb 8th 2015 5:26pm)" \
+   -i file=reads1.fastq.gz -i paired_fastq=reads2.fastq.gz \
+   -i novocraft_tarball=novocraftV3.02.08.Linux3.0.tar.gz \
+   -i gatk_tarball=GenomeAnalysisTK-3.3-0.tar.bz2
 ```
 
 Of course, substitute the exact name of your copy of the workflow and input filenames. (You could change the workflow object's name to make it easier to enter here.)
