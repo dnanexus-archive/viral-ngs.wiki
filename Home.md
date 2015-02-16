@@ -113,6 +113,7 @@ and perhaps take it over to BLAT at the [UCSC Ebola Portal](https://genome.ucsc.
 
 ![](https://dnanexus.github.io/viral-ngs/wiki/1600_blat.png)
 
+Congratulations! You can now reuse the workflow object you copied into your project to run additional samples you upload. From time to time, updated versions of the workflow may be published in the Broad Inst Viral NGS public project. Workflow objects in other projects are *not* automatically updated, so you'll need to copy the new version over again to use it.
 
 ### Sharing with others
 
