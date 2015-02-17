@@ -113,15 +113,17 @@ and perhaps take it over to BLAT at the [UCSC Ebola Portal](https://genome.ucsc.
 
 ![](https://dnanexus.github.io/viral-ngs/wiki/1600_blat.png)
 
-Congratulations! You can now reuse the workflow object you copied into your project to run additional samples you upload. From time to time, updated versions of the workflow may be published in the Broad Inst Viral NGS public project. Workflow objects in other projects are *not* automatically updated, so you'll need to copy the new version over to use it.
+Congratulations! You can now reuse the workflow object you copied into your project to run additional samples you upload, including running multiple samples in parallel if needed. Setting the sample name, analysis name, and output folder when you launch will help to keep your project tidy.
+
+From time to time, updated versions of the workflow may be published in the [Broad Inst Viral NGS](https://platform.dnanexus.com/projects/BXx29vQ0y3FfPJv100237B88/data/) public project. The version saved in your project is not automatically updated (ensuring reproducibility), so you'll need to copy the new version over to use it.
 
 ### Sharing with others
 
 ![](https://wiki.dnanexus.com/Images/ui-guide-5.png)
 
-You can share your project with another DNAnexus user by clicking the blue Share button. Enter their username or e-mail address and choose an appropriate permissions level. Another option is to make your project "public", meaning that any DNAnexus user can discover and view it. This is found in the project settings view (the gear icon in the project toolbar).
+You can share your project with another DNAnexus user by clicking the blue Share button. Enter their username or e-mail address and choose an appropriate permissions level. To share only some of your data - perhaps only the final products, for example - create a second project, copy the desired data into it, and share that project.
 
-To share only some of your data - perhaps only the final products, for example - create a second project, copy the desired data into it, and share that project.
+Another option is to make a project "public", meaning that any DNAnexus user can discover and view it. This is found in the project settings view (the gear icon in the project toolbar). But this should not be used for projects containing proprietary software packages.
 
 ## Troubleshooting failures
 
