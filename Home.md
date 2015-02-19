@@ -4,7 +4,7 @@
 
 **WORKING DRAFT: may be out-of-date or wrong.**
 
-[DNAnexus](https://www.dnanexus.com) and the [Sabeti lab](http://www.sabetilab.org/) have collaborated to provide a cloud-based version of the [Broad Institute Viral Genomics](https://github.com/broadinstitute/viral-ngs) pipeline for assembly of EBOV genomes from metagenomic RNA-seq data. The pipeline uses paired-end reads from Illumina NGS instruments, formatted either as a pair of FASTQ files or as an "unmapped BAM" file.
+[DNAnexus](https://www.dnanexus.com) and the [Sabeti lab](http://www.sabetilab.org/) have collaborated to provide a cloud-based version of the [broadinstitute/viral-ngs](https://github.com/broadinstitute/viral-ngs) pipeline for assembly of EBOV genomes from metagenomic RNA-seq data. The pipeline uses paired-end reads from Illumina NGS instruments, formatted either as a pair of FASTQ files or as an "unmapped BAM" file.
 
 To begin using the pipeline, you'll first create a DNAnexus account and project. Then you'll securely upload your NGS data and a couple required software packages. The pipeline can take several hours to run, depending on the experimental design and sequencing depth. It begins by depleting the input dataset of any reads matching the human genome/transcriptome, so that the remaining "cleaned" metagenomic data may be shared or published with reduced privacy risks. The final result is an assembly in FASTA format, and a BAM file containing the cleaned reads mapped back to the assembly. 
 
