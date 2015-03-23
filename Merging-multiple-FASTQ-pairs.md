@@ -38,3 +38,12 @@ If you provide an unmapped BAM file to the assembly workflow, leave the **paired
 
 ![](https://dnanexus.github.io/viral-ngs/wiki/0800_analysisdialog.png)
 
+## Splicing fastqs_to_bam into the workflow
+
+If you plan on numerous analyses with pooled runs, it's possible to splice the **fastqs_to_bam** step into the main workflow, so that the whole process runs unattended. To do this, find the assembly workflow in your project, and click **Edit**
+
+![](https://dnanexus.github.io/viral-ngs/wiki/fastqs_to_bam/0900_editworkflow.png)
+
+Here you can add the **fastqs_to_bam** stage, move it to the beginning, and drag its output to the input of the **deplete** stage. Here's what it should look like:
+
+![](https://dnanexus.github.io/viral-ngs/wiki/fastqs_to_bam/1000_editedworkflow.png)
