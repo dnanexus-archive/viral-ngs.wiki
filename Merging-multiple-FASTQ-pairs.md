@@ -20,11 +20,11 @@ The order of these files will be important. Click on the "*n* items selected" su
 
 ![](https://dnanexus.github.io/viral-ngs/wiki/fastqs_to_bam/0500_fastq1order.png)
 
-Save these inputs and switch to the **fastq2** input.Similarly, select the FASTQ files corresponding to the "right" mate reads of your sequencing runs.
+Save these inputs and switch to the **fastq2** input, then select the FASTQ files corresponding to the "right" mate reads of your sequencing runs.
 
 ![](https://dnanexus.github.io/viral-ngs/wiki/fastqs_to_bam/0600_fastq2.png)
 
-Also verify or correct the order of these files, which must match the order of the **fastq1** files.
+Also verify or correct the order of these files, which **must match** the order of the **fastq1** files.
 
 ![](https://dnanexus.github.io/viral-ngs/wiki/fastqs_to_bam/0700_fastq2order.png)
 
