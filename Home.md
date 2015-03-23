@@ -168,3 +168,7 @@ dx run "viral-ngs-assembly (Copy: Feb 8th 2015 5:26pm)" \
 Of course, substitute the exact name of your copy of the workflow and input filenames. (You could change the workflow object's name to make it easier to enter here.)
 
 The command-line interface can be scripted to run large numbers of samples, or to automate data upload and analysis from your LIMS.
+
+### Combining multiple sequencing runs
+
+If you have multiple pairs of FASTQ files from different sequencing runs of the same sample, a [utility is available](https://github.com/dnanexus/viral-ngs/wiki/Merging-multiple-FASTQ-pairs) to combine them into an unmapped BAM file, which you can then use as the assembly workflow input.
