@@ -1,0 +1,2 @@
+The assembly workflow usually takes as input one pair of FASTQ files. If you have multiple pairs of FASTQ files from different sequencing runs of the same sample, the workflow can not use those directly. However, the workflow can alternatively take as input a so-called "unmapped" BAM file, which can hold combined runs as *read groups* within the BAM. A utility called *fastqs_to_bam* is available to merge multiple pairs of FASTQ files into such an unmapped BAM file.
+
