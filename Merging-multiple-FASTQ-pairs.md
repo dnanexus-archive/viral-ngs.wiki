@@ -12,5 +12,29 @@ Click on the **fastqs_to_bam** applet name to get it ready to run.
 
 ![](https://dnanexus.github.io/viral-ngs/wiki/fastqs_to_bam/0300_runapplet.png)
 
+Click the **fastq1** input. In the selection dialog that appears, use the checkboxes to select all the FASTQ files corresponding to the "left" mate reads of your sequencing runs. 
 
+![](https://dnanexus.github.io/viral-ngs/wiki/fastqs_to_bam/0400_fastq1.png)
+
+The order of these files will be important. Click on the "*n* items selected" subheading and verify the order; drag-and-drop to rearrange as needed.
+
+![](https://dnanexus.github.io/viral-ngs/wiki/fastqs_to_bam/0500_fastq1order.png)
+
+Save these inputs and switch to the **fastq2** input.Similarly, select the FASTQ files corresponding to the "right" mate reads of your sequencing runs.
+
+![](https://dnanexus.github.io/viral-ngs/wiki/fastqs_to_bam/0600_fastq2.png)
+
+Also verify or correct the order of these files, which must match the order of the **fastq1** files.
+
+![](https://dnanexus.github.io/viral-ngs/wiki/fastqs_to_bam/0700_fastq2order.png)
+
+Save these inputs, making the applet ready to run. You may optionally click on the gear icon to modify the sample names that will be associated with the BAM read groups, or the filename of the resulting BAM file. If you don't set these explicitly, they'll be derived from the FASTQ filenames.
+
+![](https://dnanexus.github.io/viral-ngs/wiki/fastqs_to_bam/0800_filled.png)
+
+When ready, click **Run Analysis**. When the **fastqs_to_bam** job finishes, it will output the merged BAM file into your project, which you can then use as the input to the assembly workflow according to the [main instructions](https://github.com/dnanexus/viral-ngs/wiki/Home).
+
+If you provide an unmapped BAM file to the assembly workflow, leave the **paired_fastq** input empty.
+
+![](https://dnanexus.github.io/viral-ngs/wiki/0800_analysisdialog.png)
 
