@@ -38,7 +38,7 @@ If you provide an unmapped BAM file to the assembly workflow, leave the **paired
 
 ![](https://dnanexus.github.io/viral-ngs/wiki/0800_analysisdialog.png)
 
-## Splicing fastqs_to_bam into the workflow
+### Splicing fastqs_to_bam into the workflow
 
 If you plan on numerous analyses with pooled runs, it's possible to splice the **fastqs_to_bam** step into the main workflow, so that the whole process runs unattended. To do this, find the assembly workflow in your project, and click **Edit**
 
