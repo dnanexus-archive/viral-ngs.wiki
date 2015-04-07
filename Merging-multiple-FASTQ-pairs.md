@@ -28,11 +28,17 @@ Also verify or correct the order of these files, which **must match** the order 
 
 ![](https://dnanexus.github.io/viral-ngs/wiki/fastqs_to_bam/0700_fastq2order.png)
 
-Save these inputs, making the applet ready to run. You may optionally click on the gear icon to modify the sample names that will be associated with the BAM read groups, or the filename of the resulting BAM file. If you don't set these explicitly, they'll be derived from the FASTQ filenames.
+Save these inputs to return to the Run dialog. Click on the gear icon to configure additional fastq_to_bam settings.
 
 ![](https://dnanexus.github.io/viral-ngs/wiki/fastqs_to_bam/0800_filled.png)
 
-When ready, click **Run Analysis**. When the **fastqs_to_bam** job finishes, it will output the merged BAM file into your project, which you can then use as the input to the assembly workflow according to the [main instructions](https://github.com/dnanexus/viral-ngs/wiki/Home).
+Enter a descriptive sample name (don't use spaces or special characters), and set **one_sample** to True. Then click Save to return to the Run dialog.
+
+![](https://dnanexus.github.io/viral-ngs/wiki/fastqs_to_bam/0850_samplename.png)
+
+When ready, click **Run Analysis**.
+
+When the **fastqs_to_bam** job finishes, it will output the merged BAM file into your project, which you can then use as the input to the assembly workflow according to the [main instructions](https://github.com/dnanexus/viral-ngs/wiki/Home).
 
 If you provide an unmapped BAM file to the assembly workflow, leave the **paired_fastq** input empty.
 
@@ -47,3 +53,5 @@ If you plan on numerous analyses with pooled runs, it's possible to splice the *
 Here you can add the **fastqs_to_bam** stage, move it to the beginning, and drag its output to the input of the **deplete** stage. Here's what it should look like:
 
 ![](https://dnanexus.github.io/viral-ngs/wiki/fastqs_to_bam/1000_editedworkflow.png)
+
+Don't forget to set **one_sample** to True in the fastqs_to_bam stage configuration.
