@@ -61,6 +61,10 @@ The assembly workflow has been published in a public DNAnexus project, [Broad In
 
 Navigate to your project and press **Copy into this folder**.
 
+### Working with a diverse number of viral species
+
+The workflow has been pre-configured to assemble samples of Ebola and Lassa viruses. If you are working with a different viral species, you would need to fetch the genomes for the species of interest. [A utility applet](https://github.com/dnanexus/viral-ngs/wiki/Fetching-Additional-Viral-Genome-for-Filtering-and-Scaffolding) has been provided for this purpose.
+
 ### Run the workflow and monitor its progress
 
 Back in your project, **click on the workflow** you just copied in, opening the **Run Analysis** dialog, in which we'll supply the required inputs and then launch the workflow.
