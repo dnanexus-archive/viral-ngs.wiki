@@ -8,6 +8,10 @@ To begin using the pipeline, you'll first create a DNAnexus account and project.
 
 If your samples are multiplexed to sequencing lanes, then as of now the data should be demultiplexed prior to upload. If you'd like to include basecalling or demultiplexing in the cloud workflow, contact us and we can set this up for you.
 
+## Assembly of viral genomes of diverse species
+
+The workflow has been pre-configured for assembly of the EBOV genome. If you intend to assemble a different viral species, you can still use the viral-ngs pipeline described in this document. You would need to perform an additional step to fetch the reference genomes for the species of interest. Continue with this tutorial until the **Run the workflow and monitor its progress** step, and then refer to the documentation of [a utility applet](https://github.com/dnanexus/viral-ngs/wiki/Fetching-Additional-Viral-Genome-for-Filtering-and-Scaffolding) that is written for this purpose.
+
 ## Step-by-step: assembling an EBOV genome
 
 ### Create a DNAnexus project
@@ -61,11 +65,9 @@ The assembly workflow has been published in a public DNAnexus project, [Broad In
 
 Navigate to your project and press **Copy into this folder**.
 
-### Working with a diverse number of viral species
-
-The workflow has been pre-configured to assemble samples of Ebola and Lassa viruses. If you are working with a different viral species, you would need to fetch the genomes for the species of interest. [A utility applet](https://github.com/dnanexus/viral-ngs/wiki/Fetching-Additional-Viral-Genome-for-Filtering-and-Scaffolding) has been provided for this purpose.
-
 ### Run the workflow and monitor its progress
+
+*If you're working with a virus rather than EBOV, you should refer to the [documentation of the utility tool](https://github.com/dnanexus/viral-ngs/wiki/Fetching-Additional-Viral-Genome-for-Filtering-and-Scaffolding) to fetch the reference genome files necessary for `filter` and `scaffold` step of the pipeline.*
 
 Back in your project, **click on the workflow** you just copied in, opening the **Run Analysis** dialog, in which we'll supply the required inputs and then launch the workflow.
 
