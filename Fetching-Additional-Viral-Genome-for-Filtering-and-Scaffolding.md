@@ -33,9 +33,10 @@ Click on **Run as Analysis** to launch the fasta-fetcher applet.
 You can monitor the progress of the applet in the **Monitor** tab of your project
 ![monitor](https://cloud.githubusercontent.com/assets/13123683/9286212/e9847a0e-42a3-11e5-94cf-96141f1e9d8f.png)
 
-Once the job is **done**, the applet will produce 1 output file which contains the fetched genomic file. If multiple NCBI accession numbers were provided, the multiple fastas obtained will be concatenated to give the single output file.
+Once the job is **done**, the applet will produce 1 output file which contains the fetched genomic file in your chosen output directory. If multiple NCBI accession numbers were provided, the multiple fastas obtained will be concatenated to give a single output file.
 
-In the viral-ngs pipeline, you should replace the **targets** input of the `filter` step and the **referece_genome** input of the `scaffold` step with the appropriate genomic files you have just fetched. 
+In the viral-ngs pipeline, you should replace the **targets** input of the `filter` step and the **referece_genome** input of the `scaffold` step with the appropriate genomic files you have just fetched. You can follow the rest of the tutorial on the wiki [homepage](https://github.com/dnanexus/viral-ngs/wiki#run-the-workflow-and-monitor-its-progress).
+
 ![setinput](https://cloud.githubusercontent.com/assets/13123683/9286279/ef10e6aa-42a4-11e5-8f46-a12adb976a96.png)
 
 *Advanced users:* Depending on your use case, the **targets** and **reference_genome** files may be different. Please refer to upstream documentation on the `filter` step [(see filter_lastal subcommand)](http://viral-ngs.readthedocs.org/en/latest/taxon_filter.html) and `scaffold` step [(see order_and_orient subcommand)](http://viral-ngs.readthedocs.org/en/latest/assembly.html)
