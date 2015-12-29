@@ -46,7 +46,7 @@ The assembly workflow requires Novoalign and GATK, which aren't bundled due to t
 
 Version | Tarball file / MD5 | Website
 --- | --- | ---
-Novocraft Programs V3.02.08 X86-64 Linux 3.0 Kernel | `novocraftV3.02.08.Linux3.0.tar.gz` `05810e0da23340300482eba2e47bc45e` | [Link](http://www.novocraft.com/main/page.php?s=download)
+Novocraft Programs V3.02.08 X86-64 Linux 3.0 Kernel | `novocraftV3.02.08.Linux3.0.tar.gz` `05810e0da23340300482eba2e47bc45e` | [Link](http://www.novocraft.com/support/download/)
 GATK v3.3-0-g37228af | `GenomeAnalysisTK-3.3-0.tar.bz2` `e3d9d6e87825078d1a574c5bb469a1b4` | [Link](https://www.broadinstitute.org/gatk/download/auth?package=GATK)
 
 The workflow has been validated using these exact versions, but other recent versions will probably work too.
