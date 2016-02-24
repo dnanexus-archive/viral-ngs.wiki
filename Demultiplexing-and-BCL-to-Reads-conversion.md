@@ -7,6 +7,10 @@ This applet expects the RUN directory from Illumina instruments to be uploaded o
 
 Optionally, a user-defined SampleSheet can be provided. This SampleSheet file should be a tab-limited or comma-separated file with header and four named columns: barcode_name, library_name, barcode_sequence_1, barcode_sequence_2. Providing an external SampleSheet will override the existing SampleSheet found in the the RUN folder. If an external SampleSheet is not provided by user, the default behavior is to look for a SampleSheet.csv in the root of the RUN directory.
 
+## Output files
+
+This applet outputs a series of demultiplexed unmapped bam files (1 for each sample as specified in the SampleSheet), as well as a metric file for QC purposes.
+
 ## Running the demux applet
 
 To use this applet, open the [Broad Inst Viral NGS](https://platform.dnanexus.com/projects/BXx29vQ0y3FfPJv100237B88/data/utilities) project, and find the applet in the **utilities** folder.
