@@ -2,6 +2,10 @@
 
 The **Demultiplexing and BCL to Reads conversion** applet (hereforth referred to as *viral-ngs-demux*) is relevant to users who have raw BCL data from Illumina instruments and need to convert these binary files to demultiplexed read files compatible to various downstream viral-ngs pipelines.
 
+To find the DNAnexus applet ID associated with the latest release of the *viral-ngs-demux* tool, perform the following command on the command line in a unix environment with dx-toolkit installed:
+
+`dx find data --class applet --path project-BXx29vQ0y3FfPJv100237B88:/utilities --name viral-ngs-demux --brief | cut -f2 -d ':'`
+
 ## Required Files
 This applet expects the RUN directory from Illumina instruments to be uploaded onto the DNAnexus platform using the DNAnexus `incremental-upload` tool. For an example of setting up `incremental-upload` through Ansible, please refer to the `dx-streaming-upload` role ([github repo](https://github.com/dnanexus-rnd/dx-streaming-upload)). Please refer to the [documentation](https://github.com/dnanexus-rnd/dx-streaming-upload#role-variables) of `dx-streaming-upload` on suggestions to automatically launch this applet upon successful upload of a RUN. An alternative version of this module which support `tar` files that can be decompressed to reconstitute the RUN directory is forthcoming.
 
