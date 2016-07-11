@@ -1,14 +1,8 @@
-*[This is a preview feature in development, some functionality and files mentioned may not be currently available, please stay tuned for updates]*
-
 The assembly workflow has been pre-configured for assembly of the Ebola and Lassa viruses. If you are interested in assembly of other viruses besides these two, it is necessary to obtain the genomic fasta files of the viral species of interest. The `viral-ngs-fasta-fetcher` applet provides a simple way to download genomic files and format them in a way consistent with the pipeline.
 
 To use this, open the [Broad Inst Viral NGS](https://platform.dnanexus.com/projects/BXx29vQ0y3FfPJv100237B88/data/utilities) project, and find the applet in the **utilities** folder.
 
-[upcoming]
-
 Click the **Copy** button to copy the applet into the project where you want to store the fetched genomic files, then switch over to that project.
-
-[upcoming]
 
 Click on the **viral-ngs-fasta-fetcher** applet name to launch the run dialogue.
 ![screen shot 2015-08-14 at 4 01 08 pm](https://cloud.githubusercontent.com/assets/13123683/9285773/6277414a-429e-11e5-8c4d-eba684e6736a.png)
